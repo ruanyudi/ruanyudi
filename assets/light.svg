@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="550" viewBox="0 0 1060 550" role="img" aria-labelledby="title desc">
 <title id="title">Yudi Ruan · @ruanyudi</title>
 <desc id="desc">An animated ASCII portrait of Yudi Ruan, with research projects and public GitHub statistics.</desc>
-<metadata>{"followers": 15, "repos": 16, "since": "Jan 2020", "stars": 19}</metadata>
+<metadata>{"followers": 15, "repos": 10, "since": "Jan 2020", "stars": 18}</metadata>
 <style>
   svg {font:18px Menlo, Consolas, "Liberation Mono", monospace; fill:#1d3047}
   text {white-space:pre; font-variant-ligatures:none}
@@ -191,10 +191,10 @@
 <path class="rule" d="M90 404 H560"/>
 <text x="0" y="445" class="key">Public repos</text>
 <path class="lead" d="M146 441 H223"/>
-<text x="259" y="445" class="value">16</text>
+<text x="259" y="445" class="value">10</text>
 <text x="301" y="445" class="key">Stars</text>
 <path class="lead" d="M370 441 H524"/>
-<text x="560" y="445" class="value">19</text>
+<text x="560" y="445" class="value">18</text>
 <text x="0" y="475" class="key">Followers</text>
 <path class="lead" d="M113 471 H223"/>
 <text x="259" y="475" class="value">15</text>
