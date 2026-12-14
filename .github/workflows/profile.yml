@@ -1,0 +1,38 @@
+name: Refresh profile card
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile.yml
+      - scripts/*.py
+      - assets/*.txt
+      - assets/*-blink.json
+
+permissions:
+  contents: write
+
+concurrency: refresh-profile
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Refresh public GitHub stats
+        run: python3 scripts/render.py --refresh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish changed cards
+        run: |
+          git add -- assets/*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile stats"
+          git push origin HEAD:main
