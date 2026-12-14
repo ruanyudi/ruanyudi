@@ -184,9 +184,9 @@
 <text x="0" y="332" class="key">KanSeg-Bi</text>
 <path class="lead" d="M113 328 H265"/>
 <text x="554" y="332" class="value">Bridge crack segmentation</text>
-<text x="0" y="362" class="key">VideoSys-allegro</text>
-<path class="lead" d="M190 358 H364"/>
-<text x="554" y="362" class="value">Video generation</text>
+<text x="0" y="362" class="key">TERRA-Advanced</text>
+<path class="lead" d="M168 358 H265"/>
+<text x="554" y="362" class="value">Cooperative path planning</text>
 <text x="0" y="410" class="section">GitHub</text>
 <path class="rule" d="M90 404 H554"/>
 <text x="0" y="445" class="key">Public repos</text>

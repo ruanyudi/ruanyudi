@@ -21,7 +21,7 @@ BIO = [
 PROJECTS = [
     ("ECAFormer", "Low-light image enhancement"),
     ("KanSeg-Bi", "Bridge crack segmentation"),
-    ("VideoSys-allegro", "Video generation"),
+    ("TERRA-Advanced", "Cooperative path planning"),
 ]
 # background, border, rule, text, keys, accent, portrait
 THEMES = {
