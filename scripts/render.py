@@ -1,7 +1,6 @@
 """Rebuild the profile SVGs with Python 3. Use --refresh to query GitHub."""
 import argparse
 import json
-from itertools import groupby
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
@@ -27,20 +26,6 @@ PROJECTS = [
 THEMES = {"light": ("#fff", "#000"), "dark": ("#000", "#fff")}
 
 
-# Weight the printed area of each character for small-screen contrast.
-DENSITY = {char: n for n, group in enumerate((
-    " .", ",:-~;!", "/|r+", "*cvx%JCYfti", "ouIwyaXZ", "m$E#b8&Q", "0NW@MB"
-)) for char in group}
-
-
-def shade(text):
-    result = []
-    for level, run in groupby(text, key=DENSITY.__getitem__):
-        data = escape("".join(run))
-        result.append(data if level == 5 else f'<tspan class="l{level}">{data}</tspan>')
-    return "".join(result)
-
-
 def portrait(theme):
     lines = (ASSETS / f"{theme}.txt").read_text().splitlines()
     rows = []
@@ -50,7 +35,7 @@ def portrait(theme):
             x = (len(text) - len(glyphs)) * 4.6
             rows.append(
                 f'<text x="{x:.1f}" y="{i*6.75+6:.2f}" textLength="{len(glyphs)*4.6:.1f}" '
-                f'lengthAdjust="spacingAndGlyphs">{shade(glyphs)}</text>'
+                f'lengthAdjust="spacingAndGlyphs">{escape(glyphs)}</text>'
             )
     return "\n".join(rows)
 
@@ -105,12 +90,6 @@ def card(theme, stats, mobile):
   svg {{font:18px Menlo, Consolas, "Liberation Mono", monospace; fill:{ink}}}
   text {{white-space:pre; font-variant-ligatures:none}}
   .portrait {{font-size:7.65px; font-weight:bold; fill:{ink}; text-rendering:geometricPrecision}}
-  .l0 {{opacity:.28}}
-  .l1 {{opacity:.44}}
-  .l2 {{opacity:.57}}
-  .l3 {{opacity:.73}}
-  .l4 {{opacity:.91}}
-  .l6 {{stroke:{ink}; stroke-width:.4}}
   .prompt {{font-weight:bold; font-size:24px}}
   .section {{font-weight:bold; font-size:19px}}
   .key {{opacity:.83}}
@@ -136,13 +115,13 @@ def main():
     if args.refresh:
         stats = fetch_stats()
     else:
-        snapshot = ET.parse(ASSETS / "profile-light.svg").findtext("{*}metadata")
+        snapshot = ET.parse(ASSETS / "ascii-light.svg").findtext("{*}metadata")
         stats = json.loads(snapshot)
     for theme in THEMES:
         for layout in ("", "-mobile"):
             svg = card(theme, stats, bool(layout))
             ET.fromstring(svg)
-            (ASSETS / f"profile-{theme}{layout}.svg").write_text(svg, encoding="utf-8")
+            (ASSETS / f"ascii-{theme}{layout}.svg").write_text(svg, encoding="utf-8")
 
 
 if __name__ == "__main__":

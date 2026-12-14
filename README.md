@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/profile-dark-mobile.svg">
-  <source media="(max-width: 640px)" srcset="./assets/profile-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-  <img width="100%" src="./assets/profile-light.svg" alt="Yudi Ruan (阮宇迪) · Artificial Intelligence at Chongqing Jiaotong University · Vision-language models, image enhancement, segmentation and path planning">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/ascii-dark-mobile.svg">
+  <source media="(max-width: 640px)" srcset="./assets/ascii-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ascii-dark.svg">
+  <img width="100%" src="./assets/ascii-light.svg" alt="Yudi Ruan (阮宇迪) · Artificial Intelligence at Chongqing Jiaotong University · Vision-language models, image enhancement, segmentation and path planning">
 </picture>
 
 <p align="center">

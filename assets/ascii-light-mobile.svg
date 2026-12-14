@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="1000" viewBox="0 0 610 1000" role="img" aria-labelledby="title desc">
+<title id="title">Yudi Ruan · @ruanyudi</title>
+<desc id="desc">A monochrome ASCII portrait of Yudi Ruan, with research projects and public GitHub statistics.</desc>
+<metadata>{"followers": 15, "repos": 5, "since": "Jan 2020", "stars": 18}</metadata>
+<style>
+  svg {font:18px Menlo, Consolas, "Liberation Mono", monospace; fill:#000}
+  text {white-space:pre; font-variant-ligatures:none}
+  .portrait {font-size:7.65px; font-weight:bold; fill:#000; text-rendering:geometricPrecision}
+  .prompt {font-weight:bold; font-size:24px}
+  .section {font-weight:bold; font-size:19px}
+  .key {opacity:.83}
+  .value {text-anchor:end}
+  .rule, .lead {stroke:#000; stroke-opacity:.26; stroke-width:1}
+  .lead {stroke-dasharray:.01 7; stroke-linecap:round; stroke-width:2.2}
+</style>
+<rect x=".5" y=".5" width="609" height="999" rx="16" fill="#fff" stroke="#000" stroke-opacity=".17"/>
+<g transform="translate(82 9) scale(.88)" class="portrait">
+<text x="248.4" y="12.75" textLength="23.0" lengthAdjust="spacingAndGlyphs">,~,,,</text>
+<text x="225.4" y="19.50" textLength="73.6" lengthAdjust="spacingAndGlyphs">.:|t$QQb@N$XXJ~:</text>
+<text x="197.8" y="26.25" textLength="124.2" lengthAdjust="spacingAndGlyphs">.!*c*oXNQQN@Q#&amp;&amp;MB0Nwyi|~~,</text>
+<text x="188.6" y="33.00" textLength="142.6" lengthAdjust="spacingAndGlyphs">:*yQb&amp;NW&amp;&amp;QQ8&amp;&amp;&amp;&amp;WW8bWQ&amp;MQMWar:</text>
+<text x="147.2" y="39.75" textLength="193.2" lengthAdjust="spacingAndGlyphs">.,./||maXBB$QWBBNWBBBB@@&amp;@880QW&amp;&amp;MBWMNZZ/,</text>
+<text x="147.2" y="46.50" textLength="197.8" lengthAdjust="spacingAndGlyphs">,/iBBB0@@Q@BB@BBBBBB@BBMBMM0&amp;&amp;Q#$$0M&amp;@&amp;&amp;#a*</text>
+<text x="142.6" y="53.25" textLength="207.0" lengthAdjust="spacingAndGlyphs">./w@W&amp;QEBBBBBB0BBBM@@@WWBBMBNWWQ&amp;Nb&amp;&amp;MQ@$&amp;0M/</text>
+<text x="133.4" y="60.00" textLength="220.8" lengthAdjust="spacingAndGlyphs">,*EBM@&amp;Q&amp;Q@NMWMBBMBBQBBBBBBBB@BMBM&amp;#EE$&amp;BQ@BNBQ|</text>
+<text x="124.2" y="66.75" textLength="234.6" lengthAdjust="spacingAndGlyphs">!C8B88Q8b&amp;Q00BBBQBBBWNBB0QBBM@N00@B@B@bE8Q0@BWBQNEc</text>
+<text x="119.6" y="73.50" textLength="248.4" lengthAdjust="spacingAndGlyphs">IBBWQ#Q&amp;NN0&amp;0MNMBMMBN@BBW0WQNMMWQWWBWMNMNW&amp;$QEN#WBMWE,</text>
+<text x="115.0" y="80.25" textLength="257.6" lengthAdjust="spacingAndGlyphs">*B&amp;&amp;NQQ#NQ0WNBWBMBBNBWNNBBM@MM&amp;0Q&amp;QBWBBB@BWM8W&amp;&amp;8NEW8@Qr</text>
+<text x="110.4" y="87.00" textLength="266.8" lengthAdjust="spacingAndGlyphs">+MQQ&amp;Q8Q&amp;bNW@@0MMMMWQBBMMBMB0MBN&amp;W@WBQ0N0MWWNQw$ZZbZm@m#0*</text>
+<text x="101.2" y="93.75" textLength="280.6" lengthAdjust="spacingAndGlyphs">.iMQ$800QQ&amp;@WMQ#QBBNM0B0M0BB@0MMQBWBM0B0&amp;&amp;QM0NE&amp;Qb$X&amp;W&amp;mmE&amp;Q;</text>
+<text x="101.2" y="100.50" textLength="280.6" lengthAdjust="spacingAndGlyphs">IMQNQ&amp;0&amp;8W&amp;&amp;8&amp;WQ00MMMMBBWBWBBBNMQ@W@BBMQN8E&amp;&amp;0Q##Q#ZE##E@WW0w</text>
+<text x="92.0" y="107.25" textLength="294.4" lengthAdjust="spacingAndGlyphs">~m880&amp;0mQ8&amp;&amp;8&amp;Q8QQWQM&amp;WBBMBQWNN&amp;WQWBB@0Q@Q&amp;&amp;8E0&amp;&amp;@WQQQQ&amp;Z##&amp;0QMc</text>
+<text x="87.4" y="114.00" textLength="303.6" lengthAdjust="spacingAndGlyphs">,Z8Z0NM&amp;E&amp;WW&amp;&amp;&amp;ZEN&amp;@Q&amp;&amp;@NBMWQWW@N&amp;&amp;QNWW&amp;$ZE@mZ&amp;&amp;&amp;Q&amp;#Q0QQQQ#ZX0&amp;@Q;</text>
+<text x="87.4" y="120.75" textLength="308.2" lengthAdjust="spacingAndGlyphs">o8&amp;Q$&amp;W#M0Q&amp;8&amp;NbMQQQQMWBNWWWBBB0WQ&amp;EbMB@0ZmQZZW8Q8ZbN&amp;NBBWQ88QM@QX.</text>
+<text x="82.8" y="127.50" textLength="312.8" lengthAdjust="spacingAndGlyphs">~bX&amp;&amp;EQ8&amp;$08&amp;&amp;Q&amp;QbWQ8BQ&amp;BBBMB@0MWBQ#X$&amp;WQBbE8QBb@N@m8QQmbNBM@8b&amp;&amp;EQ%</text>
+<text x="78.2" y="134.25" textLength="322.0" lengthAdjust="spacingAndGlyphs">.aZ#Zbb#m&amp;E#80&amp;Q&amp;&amp;&amp;&amp;$Q0Q8MWBW@MB@@MQEb8b8&amp;&amp;8ZE88Q&amp;BQ#mm&amp;8ZE&amp;0Q0WWQ0Qm;</text>
+<text x="78.2" y="141.00" textLength="322.0" lengthAdjust="spacingAndGlyphs">.Zmb8&amp;&amp;&amp;8m&amp;8b&amp;8Q0E#EmE&amp;#00@&amp;&amp;MBBQMMW$#Q0$ZXZX$E$BBWbQ&amp;88$b&amp;bbW0Q$&amp;Q&amp;QC</text>
+<text x="78.2" y="147.75" textLength="326.6" lengthAdjust="spacingAndGlyphs">|aZ&amp;QEbbbb8&amp;#EEN&amp;N0&amp;ZZQ0Q&amp;&amp;Zb@@WBQW0&amp;Z$#&amp;yXmZ8N#8MQmM00MQ0&amp;EM&amp;@&amp;Q@QQ&amp;&amp;,</text>
+<text x="78.2" y="154.50" textLength="326.6" lengthAdjust="spacingAndGlyphs">cXy&amp;WQWbQQQ$b0&amp;Qb&amp;&amp;&amp;&amp;W$Z&amp;ZmQ8&amp;QWBB&amp;0$b8bEmIXZ&amp;b&amp;QNEX&amp;m0W8&amp;$WB&amp;QQW&amp;NNWQv</text>
+<text x="78.2" y="161.25" textLength="326.6" lengthAdjust="spacingAndGlyphs">vm$Zmb&amp;&amp;Q&amp;&amp;&amp;&amp;Q$#Z&amp;8$QQQb&amp;bZmXX#N0B@EZ$80$mXaX&amp;Q&amp;Q&amp;#XmZ$Q&amp;&amp;WW@&amp;WQMQWQB8*</text>
+<text x="73.6" y="168.00" textLength="331.2" lengthAdjust="spacingAndGlyphs">.Iam8mE$bm8QQ&amp;m&amp;&amp;$8&amp;&amp;8&amp;&amp;bbQEZZmXQWB&amp;XZZE&amp;mEwwIEB8MQE$ZZ$$8&amp;QBWBW88NEQ&amp;M;</text>
+<text x="73.6" y="174.75" textLength="326.6" lengthAdjust="spacingAndGlyphs">~maZa$X$$#mZ#m#mm&amp;Q#ZbE#$$Z#mXE8&amp;QQXab8QEQQZXXXWW&amp;$EaZmEE8QNQQ0N&amp;&amp;NM#MW</text>
+<text x="78.2" y="181.50" textLength="326.6" lengthAdjust="spacingAndGlyphs">IZZZZmQ#Q&amp;#&amp;&amp;Q&amp;Z&amp;&amp;E8EZE#mXZXXQ$bMZXwZZmQ8Z8EoZ&amp;&amp;@Q#XXXa#b&amp;E&amp;QbE8QQQEW&amp;.</text>
+<text x="78.2" y="188.25" textLength="322.0" lengthAdjust="spacingAndGlyphs">/ZaEbEbE#E$mX&amp;&amp;$&amp;Zm8Q$&amp;m8ZaybZXZbQ$wZam$bZZwXaIa&amp;b&amp;mXZyXXX&amp;8N8&amp;E8B@Q#c</text>
+<text x="78.2" y="195.00" textLength="322.0" lengthAdjust="spacingAndGlyphs">.X$$8&amp;Z#E$bmbE$Q&amp;QQEQmmZyii&amp;$XaXaywXZXZaEbXZoyX8&amp;#&amp;EEZm8aZEB&amp;8$m#&amp;&amp;@N/</text>
+<text x="82.8" y="201.75" textLength="317.4" lengthAdjust="spacingAndGlyphs">*bX&amp;&amp;ZZ$aZEaZ&amp;bZQb&amp;Eba$ooa&amp;$ixCawowZXZoXZ&amp;XZEZZZZZmwyZ$aX&amp;W8wQ&amp;NMQ@0;</text>
+<text x="82.8" y="208.50" textLength="312.8" lengthAdjust="spacingAndGlyphs">r#mQbX&amp;&amp;ZEZ$XZXZZXQmZXyyam&amp;XaiixyXoXZmXaZ&amp;ZmaItivoIIwIioaEQwXM&amp;QBQ@Z</text>
+<text x="87.4" y="215.25" textLength="308.2" lengthAdjust="spacingAndGlyphs">vN&amp;0&amp;QmbXZXmmbZZ##0a#8m$ZEyXXwvixoXwaIZmbaZwXwwoCuyIuXiwaaamBB&amp;8QB!</text>
+<text x="87.4" y="222.00" textLength="303.6" lengthAdjust="spacingAndGlyphs">,Z@&amp;W@Xba#aoXmZ#$&amp;#EXZXIZyiwwauXwZXZZXwXywCJv+*cv**cJvXXxCiX&amp;Q$ZXX</text>
+<text x="92.0" y="228.75" textLength="299.0" lengthAdjust="spacingAndGlyphs">r0WM@#&amp;QbyioaZZZ&amp;ZaIawaXaIJvoyXixovuawCwovuIiwXXIuiiIJIxxZ$&amp;myowx</text>
+<text x="96.6" y="235.50" textLength="294.4" lengthAdjust="spacingAndGlyphs">o&amp;BB80NMycioIwZZiavc*+vcc*cvcti|oxwmwCvIaoXQMNiIXyIIJCo*cw0XIuyc</text>
+<text x="101.2" y="242.25" textLength="289.8" lengthAdjust="spacingAndGlyphs">v@$IbWM8*+oiovYv%tvowaXafccicwXawX$oJcJyv+yIfcoyiooI%Iwvt$Zxiui</text>
+<text x="105.8" y="249.00" textLength="285.2" lengthAdjust="spacingAndGlyphs">*iI*Xb8ociIvvJJywci8&amp;WXvi|||I**c*oI*+!*f+***||*ctcx|viJIaZca$Y</text>
+<text x="110.4" y="255.75" textLength="280.6" lengthAdjust="spacingAndGlyphs">!ar*mZ/!victaa#X*ciioxc+!!*Xx|/rI8*r/*r||//////|~rrcwvCIb%IZ:</text>
+<text x="110.4" y="262.50" textLength="280.6" lengthAdjust="spacingAndGlyphs">.c+~XE+|ic+*v*v|||/r*cc~-/*#C;~,*XX|//!-!;//!!:/||+oJviXXvoX.</text>
+<text x="115.0" y="269.25" textLength="271.4" lengthAdjust="spacingAndGlyphs">c*!a&amp;c/tvr|+/+//|////!;/~Ja|!//*c$Z!-!~~~~;!~~/||+ovxiXoxwc</text>
+<text x="115.0" y="276.00" textLength="271.4" lengthAdjust="spacingAndGlyphs">!*-iac/+I||//+/:-~::~!-:/oc|///|*xIy/~:,::~:;!;/+vYviXivfZ,</text>
+<text x="115.0" y="282.75" textLength="266.8" lengthAdjust="spacingAndGlyphs">-c!|Iv||C*///!~,,-:,~:,,vv*//~!~|%xImv|:,,,:/||+%cccviiJyi</text>
+<text x="115.0" y="289.50" textLength="266.8" lengthAdjust="spacingAndGlyphs">.*||xo|+|v*;;~,:;,,,..~cIv/|:.:~|r*|vyIx**%fvccc**cvtwxao.</text>
+<text x="119.6" y="296.25" textLength="257.6" lengthAdjust="spacingAndGlyphs">!c|*c++/|cc!!;-,,,,~+tx*r;!!;~/rv*/vx|~;;/!/~~!|cfYt$X*-</text>
+<text x="124.2" y="303.00" textLength="243.8" lengthAdjust="spacingAndGlyphs">*c//*+cr/|v*||**r+cc|+|!*Xocxvo#ZviC|/~,;!/||+*viIu$|</text>
+<text x="124.2" y="309.75" textLength="243.8" lengthAdjust="spacingAndGlyphs">.+*||***|//!:!~!--,,:/*vCZ%xcvCxtfCc/!!;!//+|*cvtIaw.</text>
+<text x="128.8" y="316.50" textLength="234.6" lengthAdjust="spacingAndGlyphs">.:;/vv+r*///~:-!:~-///**vr|///+*+||r|/|/|||vvvvtiac</text>
+<text x="142.6" y="323.25" textLength="220.8" lengthAdjust="spacingAndGlyphs">.uc+*|/|/!!//-~~///!|||/|!//|c*|*++*||/*vcviowZ,</text>
+<text x="147.2" y="330.00" textLength="216.2" lengthAdjust="spacingAndGlyphs">|v|cc+|/||//!;/!//!/!;!/|//||r//rrr*|**xvvvoux.</text>
+<text x="147.2" y="336.75" textLength="211.6" lengthAdjust="spacingAndGlyphs">.w|+c|r||//|/!~////!//!/|/r|+*|+cc|v+ccxC%CJX/</text>
+<text x="151.8" y="343.50" textLength="202.4" lengthAdjust="spacingAndGlyphs">cx*|r|*|/r|!||/!!//|cvvviIIiuwXXIwvvciiiuyX*</text>
+<text x="151.8" y="350.25" textLength="197.8" lengthAdjust="spacingAndGlyphs">,o|+*rc*|/|//|c+*wIaaioxY%aaZZaXXxc*cxuIIIw</text>
+<text x="156.4" y="357.00" textLength="193.2" lengthAdjust="spacingAndGlyphs">/%||cc*|/r|||vZZZIitxcvvvcvcoxofc*ccviwoX|</text>
+<text x="161.0" y="363.75" textLength="184.0" lengthAdjust="spacingAndGlyphs">vi*c+v*/|/+|**vvccr+|**|*+cvxcJv*vvxIoXx</text>
+<text x="161.0" y="370.50" textLength="184.0" lengthAdjust="spacingAndGlyphs">.yC**c*cc+||///c**cc*xxoivxvvvccvvitifXI</text>
+<text x="165.6" y="377.25" textLength="188.6" lengthAdjust="spacingAndGlyphs">ZEvccxvvcc+||||r*ccvxItvcvvccvvi%voIXb0v,</text>
+<text x="161.0" y="384.00" textLength="225.4" lengthAdjust="spacingAndGlyphs">-B#ivivxxcc+*|r*r|+rccc*+ccx%vvvtCowya$WM&amp;X/;;!~.</text>
+<text x="151.8" y="390.75" textLength="266.8" lengthAdjust="spacingAndGlyphs">.*ZBEvtYoiiv***c*v||///|rr/!||*vcJiIZIiJmBNQ@@BBBBQ&amp;Z&amp;&amp;J;,</text>
+<text x="142.6" y="397.50" textLength="294.4" lengthAdjust="spacingAndGlyphs">,|ZBBMXxivxwwJovc||||//!~:/;!;|r+cvtIaXXaJmNB@&amp;NQW0BBBBB@BBBac|.</text>
+<text x="133.4" y="404.25" textLength="317.4" lengthAdjust="spacingAndGlyphs">!vZ0Q&amp;BQIt%vxCtiyIvc||/|///|//rr++vcioXIXowoXBMBQWW&amp;@BBBB0MMQBM@@QIv.</text>
+<text x="115.0" y="411.00" textLength="335.8" lengthAdjust="spacingAndGlyphs">,*vZ&amp;NWQNQBQuxxvxvtuiawiic||/|r|r|+xivwXyXyawItumB&amp;&amp;MQQQB@BBBBWQBMBQNMBX/</text>
+<text x="92.0" y="417.75" textLength="354.2" lengthAdjust="spacingAndGlyphs">.,+rI@BMWQENbMMWBXCxcv*vx%iCttwiovYivi%vtwXXXaawXiawI&amp;B&amp;QQBWW@MWB@BWBMMNBB&amp;x;</text>
+<text x="69.0" y="424.50" textLength="372.6" lengthAdjust="spacingAndGlyphs">.:|iZWN@BNBMQ0&amp;Q8Q&amp;MBBXJcxvccvccxti%wIIIaIZIouyZIwIauiwoti0MbMBWWW@@QMBMBBBQ@0$v:</text>
+<text x="69.0" y="431.25" textLength="368.0" lengthAdjust="spacingAndGlyphs">,*Z@0&amp;B88&amp;MMNNQ8&amp;@&amp;0NQZCxv*c*r*cvxvwCIiJoCxxJiyZaXiIiatitaM$QBMWBBWW0Q&amp;0MM@BQZ|.</text>
+<text x="78.2" y="438.00" textLength="349.6" lengthAdjust="spacingAndGlyphs">;cmNWMM@NM0MMNQ&amp;WQ8MMXxcc*vvcccvvvCxiywwwiXZaXiiiowyoxa&amp;B8&amp;BNB0MMM@MM@&amp;WM8t!</text>
+<text x="82.8" y="444.75" textLength="340.4" lengthAdjust="spacingAndGlyphs">,|oE&amp;M&amp;@QNBQNMBMQ&amp;NQ0ovcccc*c*vvccvowuuXZaoXuIoooxxxCZ#8&amp;NM@BBBWQ@0BMB#I|.</text>
+<text x="92.0" y="451.50" textLength="322.0" lengthAdjust="spacingAndGlyphs">,*X&amp;0MM&amp;B&amp;0&amp;W@&amp;&amp;W&amp;Nmo+vvvcc*xx*ccxciioxJxiIwoCxvix$N&amp;$MB@BN&amp;MBMWQMWac,</text>
+<text x="101.2" y="458.25" textLength="303.6" lengthAdjust="spacingAndGlyphs">:cZ8BBBM&amp;MMM&amp;&amp;&amp;&amp;0QXIvCvvvcvvvcvxvxvivvtCwavvivxX&amp;MMNBBM@BWBWQQQX*~</text>
+<text x="110.4" y="465.00" textLength="289.8" lengthAdjust="spacingAndGlyphs">:cwWWQ&amp;&amp;MQ&amp;@NE0&amp;W&amp;Iv*xCcvcxcfxxvIIxoxuiivvJomQM0M@BBBNNBQWQw*:.</text>
+<text x="119.6" y="471.75" textLength="266.8" lengthAdjust="spacingAndGlyphs">,/imQMB&amp;&amp;W&amp;@&amp;QBBZIwCvivvvvxvvixiICiiJcvvw$0@@W0BBBMWM&amp;&amp;J|,</text>
+<text x="128.8" y="478.50" textLength="248.4" lengthAdjust="spacingAndGlyphs">.;|J&amp;&amp;&amp;@&amp;&amp;8&amp;&amp;@N8XXovxvvcvcvxvvtvxvYvow8QWNM@@NBB88tc/.</text>
+<text x="142.6" y="485.25" textLength="220.8" lengthAdjust="spacingAndGlyphs">,-|JX&amp;WQQW8MQ$yio%v*cCcCcvYcxcxJta0MQ0WQMB&amp;Zxr~.</text>
+<text x="156.4" y="492.00" textLength="193.2" lengthAdjust="spacingAndGlyphs">.,/cIZXQ$N0&amp;bXvvv+vcxxxvcccvI00Q0Nb8Xic/,.</text>
+<text x="174.8" y="498.75" textLength="156.4" lengthAdjust="spacingAndGlyphs">.,;|*vwXZExv*+r;~*++|+*i#&amp;Xyxv|;:.</text>
+</g>
+<g transform="translate(28 482)">
+<text x="0" y="24" class="prompt">ruanyudi@github</text>
+<text x="0" y="68" class="key">Name</text>
+<path class="lead" d="M58 64 H332"/>
+<text x="554" y="68" class="value">Yudi Ruan  /  阮宇迪</text>
+<text x="0" y="98" class="key">University</text>
+<path class="lead" d="M124 94 H221"/>
+<text x="554" y="98" class="value">Chongqing Jiaotong University</text>
+<text x="0" y="128" class="key">Major</text>
+<path class="lead" d="M69 124 H287"/>
+<text x="554" y="128" class="value">Artificial Intelligence</text>
+<text x="0" y="158" class="key">Focus</text>
+<path class="lead" d="M69 154 H298"/>
+<text x="554" y="158" class="value">Vision-language models</text>
+<text x="0" y="188" class="key">Stack</text>
+<path class="lead" d="M69 184 H254"/>
+<text x="554" y="188" class="value">Python, C, MATLAB, PyTorch</text>
+<text x="0" y="218" class="key">Email</text>
+<path class="lead" d="M69 214 H232"/>
+<text x="554" y="218" class="value">yudi.ruan@mails.cqjtu.edu.cn</text>
+<text x="0" y="267" class="section">Projects</text>
+<path class="rule" d="M114 261 H554"/>
+<text x="0" y="302" class="key">ECAFormer</text>
+<path class="lead" d="M113 298 H243"/>
+<text x="554" y="302" class="value">Low-light image enhancement</text>
+<text x="0" y="332" class="key">KanSeg-Bi</text>
+<path class="lead" d="M113 328 H265"/>
+<text x="554" y="332" class="value">Bridge crack segmentation</text>
+<text x="0" y="362" class="key">TERRA-Advanced</text>
+<path class="lead" d="M168 358 H265"/>
+<text x="554" y="362" class="value">Cooperative path planning</text>
+<text x="0" y="410" class="section">GitHub</text>
+<path class="rule" d="M90 404 H554"/>
+<text x="0" y="445" class="key">Public repos</text>
+<path class="lead" d="M146 441 H231"/>
+<text x="256" y="445" class="value">5</text>
+<text x="298" y="445" class="key">Stars</text>
+<path class="lead" d="M367 441 H518"/>
+<text x="554" y="445" class="value">18</text>
+<text x="0" y="475" class="key">Followers</text>
+<path class="lead" d="M113 471 H220"/>
+<text x="256" y="475" class="value">15</text>
+<text x="298" y="475" class="key">Joined</text>
+<path class="lead" d="M378 471 H452"/>
+<text x="554" y="475" class="value">Jan 2020</text>
+</g>
+</svg>
