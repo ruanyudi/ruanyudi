@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="24" viewBox="0 0 80 24">
+  <style>
+    svg { color: #000 }
+    @media (prefers-color-scheme: dark) { svg { color: #fff } }
+  </style>
+  <text x="50%" y="16" text-anchor="middle" fill="currentColor" font-family="Menlo, Consolas, monospace" font-size="13">KanSeg-Bi</text>
+  <path d="M4 20 H76" stroke="currentColor" opacity=".35"/>
+</svg>

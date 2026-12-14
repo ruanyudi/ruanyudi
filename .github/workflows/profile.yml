@@ -10,7 +10,6 @@ on:
       - .github/workflows/profile.yml
       - scripts/*.py
       - assets/*.txt
-      - assets/*-blink.json
 
 permissions:
   contents: write
